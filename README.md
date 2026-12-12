@@ -1,7 +1,5 @@
 # Family Loop
 
-![family-loop project poster](docs/artwork/project-poster.png)
-
 **Track: Everyday Agents — [Agents for Humans](https://agentsforhumans.devpost.com/)**
 
 **Demo video:** [https://youtu.be/neJLUnf4qBk](https://youtu.be/neJLUnf4qBk)
